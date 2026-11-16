@@ -1,0 +1,7 @@
+{
+  "src": [
+    "pages/WelcomePage",
+    "pages/QuizPage",
+    "pages/ResultPage"
+  ]
+}

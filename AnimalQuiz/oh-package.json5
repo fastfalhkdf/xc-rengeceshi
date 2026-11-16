@@ -1,0 +1,11 @@
+{
+  "modelVersion": "6.1.0",
+  "name": "animalquiz",
+  "version": "1.0.0",
+  "description": "Animal Personality Quiz - HarmonyOS App",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {}
+}
